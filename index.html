@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="まちの経済循環を子どもの体験・学びの場に変える地域共創型の子ども応援プロジェクト、うれしism。パートナーショップ・体験施設・サポーターを募集しています。">
+  <title>うれしism | 地域共創型 子ども応援プロジェクト</title>
+
+  <!-- Google Fonts: Fraunces (display) + M PLUS Rounded 1c (Japanese) -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;0,9..144,900;1,9..144,700&family=M+PLUS+Rounded+1c:wght@300;400;500;700;900&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ======================================================
+       HEADER
+  ======================================================= -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#" class="logo" aria-label="うれしism トップ">
+        <img src="images/logo.png" alt="うれしism">
+      </a>
+
+      <nav class="nav" aria-label="メインナビゲーション">
+        <ul class="nav-list" id="navMenu">
+          <li><a href="#about"     class="nav-link">事業概要</a></li>
+          <li><a href="#purpose"   class="nav-link">事業目的</a></li>
+          <li><a href="#mechanism" class="nav-link">仕組み</a></li>
+          <li><a href="#partner"   class="nav-link">パートナー</a></li>
+          <li><a href="#contact"   class="nav-link nav-link--cta">お問い合わせ</a></li>
+        </ul>
+      </nav>
+
+      <button class="burger" id="burgerBtn" aria-label="メニュー" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <ul class="drawer-list">
+      <li><a href="#about"     class="drawer-link">事業概要</a></li>
+      <li><a href="#purpose"   class="drawer-link">事業目的</a></li>
+      <li><a href="#mechanism" class="drawer-link">仕組み</a></li>
+      <li><a href="#partner"   class="drawer-link">パートナー</a></li>
+      <li><a href="#contact"   class="drawer-link">お問い合わせ</a></li>
+    </ul>
+  </div>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+
+  <!-- ======================================================
+       HERO
+  ======================================================= -->
+  <section class="hero" id="hero">
+    <!-- Background decoration -->
+    <div class="hero-bg-ring hero-bg-ring--1" aria-hidden="true"></div>
+    <div class="hero-bg-ring hero-bg-ring--2" aria-hidden="true"></div>
+    <div class="hero-bg-dots" aria-hidden="true"></div>
+
+    <div class="hero-grid">
+      <!-- Left: text -->
+      <div class="hero-text">
+        <div class="hero-badge reveal">
+          <span class="hero-badge__dot"></span>地域共創型 子ども応援プロジェクト
+        </div>
+        <h1 class="hero-title reveal" style="--d:.1s">
+          まちの経済を、<br>
+          <em>子どもの<br>未来へ。</em>
+        </h1>
+        <p class="hero-desc reveal" style="--d:.25s">
+          地域の店舗と家庭が子どもを真ん中につながる。<br>
+          売上の一部が、すべての子どもの体験・学びに変わる。
+        </p>
+        <div class="hero-actions reveal" style="--d:.4s">
+          <a href="#about"   class="btn btn--coral">プロジェクトを知る <i class="fas fa-arrow-right"></i></a>
+          <a href="#partner" class="btn btn--ghost">パートナーになる</a>
+        </div>
+      </div>
+
+      <!-- Right: logo card -->
+      <div class="hero-visual reveal" style="--d:.2s" aria-hidden="true">
+        <div class="hero-card">
+          <img src="images/logo.png" alt="うれしism" class="hero-card__logo">
+          <div class="hero-card__tag hero-card__tag--1"><i class="fas fa-store"></i> 地域の店舗</div>
+          <div class="hero-card__tag hero-card__tag--2"><i class="fas fa-child"></i> 子どもたち</div>
+          <div class="hero-card__tag hero-card__tag--3"><i class="fas fa-landmark"></i> 体験施設</div>
+        </div>
+        <!-- floating orbs -->
+        <div class="orb orb--teal"   style="top:8%;right:-5%"></div>
+        <div class="orb orb--coral"  style="bottom:12%;left:-8%"></div>
+        <div class="orb orb--amber"  style="top:55%;right:-10%"></div>
+      </div>
+    </div>
+
+    <!-- Scroll cue -->
+    <a href="#about" class="scroll-cue" aria-label="下へスクロール">
+      <span class="scroll-cue__line"></span>
+      <span class="scroll-cue__text">SCROLL</span>
+    </a>
+  </section>
+
+
+  <!-- ======================================================
+       TICKER BAND
+  ======================================================= -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>子どもの未来 &nbsp;★&nbsp; まちの経済循環 &nbsp;★&nbsp; 体験格差の解消 &nbsp;★&nbsp; 地域共創 &nbsp;★&nbsp; うれしism &nbsp;★&nbsp; 子どもの未来 &nbsp;★&nbsp; まちの経済循環 &nbsp;★&nbsp; 体験格差の解消 &nbsp;★&nbsp; 地域共創 &nbsp;★&nbsp; うれしism &nbsp;★&nbsp;</span>
+      <span aria-hidden="true">子どもの未来 &nbsp;★&nbsp; まちの経済循環 &nbsp;★&nbsp; 体験格差の解消 &nbsp;★&nbsp; 地域共創 &nbsp;★&nbsp; うれしism &nbsp;★&nbsp; 子どもの未来 &nbsp;★&nbsp; まちの経済循環 &nbsp;★&nbsp; 体験格差の解消 &nbsp;★&nbsp; 地域共創 &nbsp;★&nbsp; うれしism &nbsp;★&nbsp;</span>
+    </div>
+  </div>
+
+
+  <!-- ======================================================
+       ABOUT
+  ======================================================= -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="about-layout">
+
+        <!-- Left: label + heading + text -->
+        <div class="about-copy">
+          <p class="eyebrow reveal">Overview</p>
+          <h2 class="section-heading reveal" style="--d:.1s">事業概要</h2>
+          <p class="body-text reveal" style="--d:.2s">
+            地域の<strong>多種多様な店舗（パートナーショップ）</strong>と連携し、
+            <strong>"売上の一部を子どものための体験・学習機会に変える"</strong>という
+            地域参加型の社会貢献活動をつくる取り組みです。
+          </p>
+          <p class="body-text reveal" style="--d:.3s">
+            物販・飲食・サービス業など、業種を問わず「まちの拠点」と、
+            地域施設・家庭・コミュニティが「子どもを真ん中にしてつながる」仕組みをつくることが特徴です。
+          </p>
+          <blockquote class="pull-quote reveal" style="--d:.4s">
+            まちの経済循環を、子どもの体験・学びの場に変える<br>
+            <strong>「地域共創型の子ども応援プロジェクト」</strong>
+          </blockquote>
+        </div>
+
+        <!-- Right: three link cards -->
+        <div class="about-cards reveal" style="--d:.2s">
+          <a href="partners.html" class="acard acard--coral">
+            <div class="acard__num">01</div>
+            <i class="fas fa-store acard__icon"></i>
+            <h3 class="acard__title">パートナーショップ</h3>
+            <p class="acard__sub">支援企業・店舗一覧はこちら</p>
+            <span class="acard__arrow"><i class="fas fa-arrow-right"></i></span>
+          </a>
+          <a href="events.html" class="acard acard--teal">
+            <div class="acard__num">02</div>
+            <i class="fas fa-calendar-check acard__icon"></i>
+            <h3 class="acard__title">イベント実績</h3>
+            <p class="acard__sub">過去のイベント実績はこちら</p>
+            <span class="acard__arrow"><i class="fas fa-arrow-right"></i></span>
+          </a>
+          <a href="voices.html" class="acard acard--amber">
+            <div class="acard__num">03</div>
+            <i class="fas fa-child acard__icon"></i>
+            <h3 class="acard__title">参加者の声</h3>
+            <p class="acard__sub">子ども・保護者の声はこちら</p>
+            <span class="acard__arrow"><i class="fas fa-arrow-right"></i></span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       PURPOSE  (full-bleed coral background)
+  ======================================================= -->
+  <section id="purpose" class="section purpose">
+    <div class="purpose-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="purpose-header">
+        <p class="eyebrow eyebrow--light reveal">Purpose</p>
+        <h2 class="section-heading section-heading--light reveal" style="--d:.1s">事業目的</h2>
+      </div>
+
+      <div class="purpose-grid">
+
+        <div class="pcard reveal" style="--d:.0s">
+          <div class="pcard__num">01</div>
+          <div class="pcard__icon-wrap pcard__icon-wrap--warm">
+            <i class="fas fa-home"></i>
+          </div>
+          <h3 class="pcard__title">子育て家庭の<br>負担を軽減する</h3>
+          <p class="pcard__text">外出・体験がしにくい家庭にも、子どもに学びや遊びの機会を届けます。子ども無料招待イベントをはじめとして、嬉しいひとときの場を提供。</p>
+        </div>
+
+        <div class="pcard reveal" style="--d:.12s">
+          <div class="pcard__num">02</div>
+          <div class="pcard__icon-wrap pcard__icon-wrap--bright">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h3 class="pcard__title">子どもの成長の<br>機会を広げる</h3>
+          <p class="pcard__text">水族館・科学館など学び・発見の場となる施設を、より多くの子どもが活用できる環境に整えます。</p>
+        </div>
+
+        <div class="pcard reveal" style="--d:.24s">
+          <div class="pcard__num">03</div>
+          <div class="pcard__icon-wrap pcard__icon-wrap--cool">
+            <i class="fas fa-city"></i>
+          </div>
+          <h3 class="pcard__title">地域全体を<br>「子育ての場」にする</h3>
+          <p class="pcard__text">子どもが外で遊び、地域の大人と触れ合う機会を増やすことで、街全体の雰囲気やつながりをポジティブに変えます。</p>
+        </div>
+
+        <div class="pcard reveal" style="--d:.36s">
+          <div class="pcard__num">04</div>
+          <div class="pcard__icon-wrap pcard__icon-wrap--purple">
+            <i class="fas fa-hands-helping"></i>
+          </div>
+          <h3 class="pcard__title">社会全体で<br>"子育て"文化を醸成する</h3>
+          <p class="pcard__text">子どもの嬉しいを第一に考える社会。成長した子どもたちが次の世代へ同じことをする「嬉しいのサイクル」をつくります。</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       MECHANISM
+  ======================================================= -->
+  <section id="mechanism" class="section mechanism">
+    <div class="container">
+      <p class="eyebrow reveal">Mechanism</p>
+      <h2 class="section-heading reveal" style="--d:.1s">事業の仕組み</h2>
+
+      <div class="mech-layout">
+
+        <!-- Steps -->
+        <ol class="steps" aria-label="4ステップの仕組み">
+          <li class="step reveal" style="--d:.0s">
+            <div class="step__badge">
+              <span>01</span>
+            </div>
+            <div class="step__body">
+              <h3>パートナーに加盟</h3>
+              <p>地域の企業・店舗が加盟。売上の一部が体験の原資になり、パートナーのブランディングにも繋がります。</p>
+            </div>
+          </li>
+          <li class="step reveal" style="--d:.1s">
+            <div class="step__badge">
+              <span>02</span>
+            </div>
+            <div class="step__body">
+              <h3>日常の消費を子どもの体験に変換</h3>
+              <p>住民が地域のお店を利用することで資金が集まり、パートナーには新規客層の獲得も見込めます。</p>
+            </div>
+          </li>
+          <li class="step reveal" style="--d:.2s">
+            <div class="step__badge">
+              <span>03</span>
+            </div>
+            <div class="step__body">
+              <h3>地域の施設・拠点と連携</h3>
+              <p>体験施設との協働により、子どもがアクセスしやすい場を創出。施設側にも新規利用者の獲得が期待できます。</p>
+            </div>
+          </li>
+          <li class="step reveal" style="--d:.3s">
+            <div class="step__badge">
+              <span>04</span>
+            </div>
+            <div class="step__body">
+              <h3>環境による体験格差の解消</h3>
+              <p>すべての子どもに機会を。地域一丸の応援体制により、生まれ育った環境を超えた可能性を届けます。</p>
+            </div>
+          </li>
+        </ol>
+
+        <!-- Circle visual -->
+        <div class="mech-circle reveal" style="--d:.2s" id="mechCircle" aria-hidden="true">
+          <div class="mc-ring"></div>
+          <div class="mc-ring mc-ring--2"></div>
+          <div class="mc-orbit">
+            <div class="mc-planet mc-planet--1"><i class="fas fa-store-alt"></i><span>地域の店舗</span></div>
+            <div class="mc-planet mc-planet--2"><i class="fas fa-users"></i><span>地域住民</span></div>
+            <div class="mc-planet mc-planet--3"><i class="fas fa-building"></i><span>体験施設</span></div>
+          </div>
+          <div class="mc-center">
+            <i class="fas fa-child"></i>
+            <span>子どもたち</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       PARTNER
+  ======================================================= -->
+  <section id="partner" class="section partner">
+    <div class="container">
+      <div class="partner-header">
+        <p class="eyebrow reveal">Join Us</p>
+        <h2 class="section-heading reveal" style="--d:.1s">パートナー募集</h2>
+        <p class="section-sub reveal" style="--d:.2s">地域の子どもたちの未来を一緒に創りませんか？</p>
+      </div>
+
+      <div class="partner-grid">
+
+        <div class="ptn-card reveal" style="--d:.0s">
+          <div class="ptn-card__stripe ptn-card__stripe--coral"></div>
+          <div class="ptn-card__head">
+            <div class="ptn-icon" style="background:linear-gradient(135deg,#FF5A4A,#FF9F5A)">
+              <i class="fas fa-store"></i>
+            </div>
+            <h3>パートナーショップ</h3>
+          </div>
+          <p>飲食店、小売店、サービス業など、業種を問わず参加いただけます。</p>
+          <ul class="ptn-list">
+            <li><span class="ptn-check">✓</span>地域貢献を通じた店舗ブランディング</li>
+            <li><span class="ptn-check">✓</span>地域コミュニティとのつながり強化</li>
+            <li><span class="ptn-check">✓</span>子育て世帯の来店促進</li>
+          </ul>
+        </div>
+
+        <div class="ptn-card reveal" style="--d:.15s">
+          <div class="ptn-card__stripe ptn-card__stripe--teal"></div>
+          <div class="ptn-card__head">
+            <div class="ptn-icon" style="background:linear-gradient(135deg,#00C4B4,#A8E6A1)">
+              <i class="fas fa-landmark"></i>
+            </div>
+            <h3>体験施設</h3>
+          </div>
+          <p>水族館、博物館、ワークショップ会場など、学びの場を提供する施設を募集しています。</p>
+          <ul class="ptn-list">
+            <li><span class="ptn-check">✓</span>新規利用者の獲得</li>
+            <li><span class="ptn-check">✓</span>社会的意義のある施設運営</li>
+            <li><span class="ptn-check">✓</span>地域全体での教育機会の充実</li>
+          </ul>
+        </div>
+
+        <div class="ptn-card reveal" style="--d:.3s">
+          <div class="ptn-card__stripe ptn-card__stripe--amber"></div>
+          <div class="ptn-card__head">
+            <div class="ptn-icon" style="background:linear-gradient(135deg,#FFB830,#9B7EDE)">
+              <i class="fas fa-hand-holding-heart"></i>
+            </div>
+            <h3>サポーター</h3>
+          </div>
+          <p>個人・団体を問わず、プロジェクトを応援してくださる方を募集しています。</p>
+          <ul class="ptn-list">
+            <li><span class="ptn-check">✓</span>子どもの未来への投資</li>
+            <li><span class="ptn-check">✓</span>地域社会への貢献</li>
+            <li><span class="ptn-check">✓</span>活動レポートの定期配信</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       CONTACT  (full-bleed dark)
+  ======================================================= -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="contact-layout">
+
+        <div class="contact-copy reveal">
+          <p class="eyebrow eyebrow--light">Contact</p>
+          <h2 class="section-heading section-heading--light" style="--d:.1s">お問い合わせ</h2>
+          <p class="contact-org">一般社団法人 うれしism</p>
+
+          <div class="contact-row">
+            <div class="contact-icon-wrap" style="background:linear-gradient(135deg,#E1306C,#833AB4)">
+              <i class="fab fa-instagram"></i>
+            </div>
+            <div>
+              <p class="contact-label">Instagram</p>
+              <a href="https://www.instagram.com/ureshism/" target="_blank" rel="noopener noreferrer" class="contact-value">@ureshism</a>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="contact-icon-wrap" style="background:linear-gradient(135deg,#FF5A4A,#FF9F5A)">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div>
+              <p class="contact-label">Email</p>
+              <p class="contact-value contact-value--muted">ureshism@gmail.com</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-cta-box reveal" style="--d:.2s">
+          <div class="contact-cta-inner">
+            <p class="contact-cta-eyebrow">Together</p>
+            <h3 class="contact-cta-heading">一緒に子どもたちの<br>未来を創りましょう</h3>
+            <p class="contact-cta-body">地域の経済循環を子どもの体験・学びに変える取り組みに、ぜひご参加ください。</p>
+            <a href="https://www.instagram.com/ureshism/" target="_blank" rel="noopener noreferrer" class="btn btn--insta btn--lg">
+              <i class="fab fa-instagram"></i> Instagram をフォロー
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       FOOTER
+  ======================================================= -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.png" alt="うれしism" class="footer-logo">
+          <p>まちの経済循環を、<br>子どもの未来に変える</p>
+        </div>
+        <div class="footer-nav">
+          <p class="footer-nav__label">MENU</p>
+          <ul>
+            <li><a href="#about">事業概要</a></li>
+            <li><a href="#purpose">事業目的</a></li>
+            <li><a href="#mechanism">仕組み</a></li>
+            <li><a href="#partner">パートナー募集</a></li>
+            <li><a href="#contact">お問い合わせ</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <p class="footer-nav__label">FOLLOW</p>
+          <a href="https://www.instagram.com/ureshism/" target="_blank" rel="noopener noreferrer" class="footer-ig-btn" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+            <span>@ureshism</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 一般社団法人 うれしism. All Rights Reserved.<br>現在設立準備中です。</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-top -->
+  <button class="back-top" id="backTop" aria-label="トップへ戻る">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
